@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Барбершоп Blade & Style в Минске — мужские стрижки, оформление бороды и королевское бритье.">
+    <meta name="keywords"
+        content="барбершоп Минск, мужская стрижка, оформление бороды, парикмахерская, запись на стрижку">
+    <title>BLADE &amp; STYLE — Барбершоп в Минске</title>
+
+
+    <link rel="icon" type="image/png" href="images/cut1.jpg">
+
+    <!-- Иконочный шрифт Font Awesome -->
+    <link rel="stylesheet" href="https://cloudflare.com 1. font-awesome/6.5.1/css/all.min.css">
+
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="logo">
+                <span class="logo-circle">✂</span>
+                <span>BLADE &amp; STYLE</span>
+            </a>
+
+
+            <div class="header-right">
+                <nav class="nav">
+                    <a href="#services">Услуги</a>
+                    <a href="#promo">Акции</a>
+                    <a href="#contacts">Контакты</a>
+                </nav>
+                <form class="search-form">
+                    <input type="text" placeholder="Найти услугу...">
+                    <button type="submit" aria-label="Поиск">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-layout" id="services">
+        <!-- Левая колонка: 2 основные услуги -->
+        <section class="posts">
+            <!-- Услуга 1 -->
+            <article class="post-card">
+                <img src="images/cut1.jpg" alt="Мужская стрижка" class="post-img">
+                <div class="post-content">
+                    <span class="tag">35 BYN • 45 мин</span>
+                    <h2>Классическая и современная мужская стрижка</h2>
+                    <p>Подберем форму стрижки с учетом особенностей роста волос и формы лица. В услугу входит мытье
+                        головы, сама стрижка ножницами и машинкой, а также легкая укладка стайлингом.</p>
+                    <p>Работаем в любых стилях: от строгого кропа и фейда до удлиненной классики.</p>
+
+                    <!-- Скрытый текст, который открывается по кнопке read... -->
+                    <div class="more-text">
+                        <p><strong>Что входит в стоимость:</strong></p>
+                        <p>1. Консультация барбера и подбор формы.<br>
+                            2. Мытье головы шампунем с массажем.<br>
+                            3. Стрижка с плавными переходами (fade) и окантовка.<br>
+                            4. Укладка профессиональной матовой глиной.</p>
+                    </div>
+
+                    <a href="#" class="btn-read">read...</a>
+                </div>
+            </article>
+
+            <!-- Услуга 2 -->
+            <article class="post-card">
+                <img src="images/cut2.jpg" alt="Моделирование бороды" class="post-img">
+                <div class="post-content">
+                    <span class="tag">25 BYN • 30 мин</span>
+                    <h2>Моделирование бороды и опасное бритье</h2>
+                    <p>Создадим четкие контуры бороды с помощью триммера и опасной бритвы со сменным лезвием.
+                        Распаривание лица горячим полотенцем делает процесс максимально комфортным.</p>
+                    <p>В завершение наносим успокаивающий бальзам и питательное масло.</p>
+
+                    <!-- Скрытый текст, который открывается по кнопке read... -->
+                    <div class="more-text">
+                        <p><strong>Этапы процедуры:</strong></p>
+                        <p>1. Выравнивание длины бороды триммером и ножницами.<br>
+                            2. Распаривание кожи горячим компрессом с эвкалиптом.<br>
+                            3. Оформление контуров опасной бритвой (шаветкой).<br>
+                            4. Охлаждающий тоник и смягчающее масло для бороды.</p>
+                    </div>
+
+                    <a href="#" class="btn-read">read...</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- Правая колонка: 2 блока (акция + косметика) и форма записи -->
+        <aside class="sidebar" id="promo">
+            <div class="info-box">
+                <img src="images/promo1.jpg" alt="Акция на первый визит" class="sidebar-img">
+                <h3><i class="fa-solid fa-percent"></i> Скидка 20% новым гостям</h3>
+                <p>На первый визит действует специальная цена на комплекс «Стрижка + Борода» у любого мастера.</p>
+            </div>
+
+            <div class="info-box">
+                <img src="images/promo2.jpg" alt="Мужская косметика" class="sidebar-img">
+                <h3><i class="fa-solid fa-spray-can-sparkles"></i> Премиум стайлинг</h3>
+                <p>Используем профессиональные глины, пасты и масла для волос, которые не склеивают пряди.</p>
+            </div>
+
+            <div class="subscribe-box">
+                <label for="email-input"><i class="fa-solid fa-envelope"></i> Онлайн-запись (mail)</label>
+                <form class="mail-form">
+                    <input type="email" id="email-input" placeholder="Ваш email для записи..." required>
+                    <button type="submit" aria-label="Отправить">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <h4>BLADE &amp; STYLE — Контакты</h4>
+                <p><i class="fa-solid fa-location-dot"></i> г. Минск, пр-т Независимости, 58</p>
+                <p><i class="fa-solid fa-phone"></i> +375 (29) 555-35-35 • Ежедневно 10:00–21:00</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Мы в соцсетях</h4>
+                <p>Примеры работ и свободные окошки:</p>
+                <div class="social-icons">
+                    <a href="https://telegram.org" target="_blank"><i class="fa-brands fa-telegram"></i> Telegram</a>
+                    <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                    <a href="https://vk.com" target="_blank"><i class="fa-brands fa-vk"></i> VK</a>
+                    <a href="https://youtube.com" target="_blank"><i class="fa-brands fa-youtube"></i> YouTube</a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
